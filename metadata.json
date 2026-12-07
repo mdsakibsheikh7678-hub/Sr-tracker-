@@ -1,0 +1,6 @@
+{
+  "name": "SR Tracker",
+  "description": "Mobile-first SR Order & Sales Tracker with bilingual Bangla + English UI, 36-item rate list, multi-item pre-order cart, commission & profit tracking, cloud sync, and Google Apps Script export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
